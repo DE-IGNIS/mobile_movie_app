@@ -1,11 +1,11 @@
-import { Image, View, Text, TextInput } from "react-native";
+import { Image, View, TextInput } from "react-native";
 import { icons } from "@/constants/icons";
 
 interface Props {
   placeholder: string;
   onPress?: () => void;
   value?: string;
-  onChangeText?: (text : string) => void;
+  onChangeText?: (text: string) => void;
 }
 
 const SearchBar = ({ placeholder, onPress, value, onChangeText }: Props) => {
